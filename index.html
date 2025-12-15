@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description"
+        content="Explore India's states, their living traditions, and local crafts. Minimal, accessible design celebrating culture and modern tech." />
+    <meta name="theme-color" content="#" />
+    <title>Heritage & Culture — India</title>
+    <link rel="stylesheet" href="index.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet" />
+    <link rel="shortcut icon" href="./assets/logo.jpg" type="image/x-icon" />
+    <link rel="stylesheet" href="reels.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="brand">
+                <svg class="logo" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <img style="width: 80px; height: 50px; border-radius: 100px;" src="assets/logo.jpg" alt="">
+                    <path d="M6 12h12" stroke="#fff" stroke-width="1.5" stroke-linecap="round" />
+                </svg>
+                <h1 class="site-title">Bharat Vibe</h1>
+            </div>
+            <nav class="main-nav" id="main-nav" aria-label="Primary">
+                <button class="nav-toggle" aria-controls="nav-list" aria-expanded="false">
+                    ☰
+                </button>
+                <ul id="nav-list" class="nav-list">
+                    <li><a href="#states">States</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#shop">Shop</a></li>
+                    <li id="reelBtn"><a href="">Reels</a></li>
+                </ul>
+            </nav>
+
+            <!-- -------------------popup---------------------- -->
+            <div class="popup" id="popup">
+                <div class="phone">
+                    <span style="background-color: red; padding: 10px; border-radius: 6px; height: 5px;cursor: pointer;"
+                        class="close" id="closePopup">×</span>
+
+                    <div class="arrow left" id="prev"><h1><</h1></div>
+                    <div class="arrow right" id="next"><h1>></h1></div>
+
+                    <div class="reels">
+                        <iframe id="reelFrame" width="100%" height="100%" frameborder="0"
+                            allow="autoplay; encrypted-media" allowfullscreen>
+                        </iframe>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <div class="controls">
+                <a class="cart-link" href="cart.html" aria-label="Open cart">
+                    <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+                        <path fill="#0b3d91"
+                            d="M7 4h-2l-1 2h2l3.6 7.59-1.35 2.45a1 1 0 0 0 .9 1.5h10v-2H9.42a.25.25 0 0 1-.22-.12L9.1 14h7.45a1 1 0 0 0 .9-.62l1.93-4.79A1 1 0 0 0 18.45 7H6.21L5.27 5H2V4h3l1 2h8l-2 5H7.5" />
+                    </svg>
+                    <span id="cart-count" class="cart-count" aria-hidden="true">0</span>
+                </a>
+                <button id="theme-toggle" aria-pressed="false" aria-label="Toggle theme">
+                    🌙
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="hero feature">
+            <div class="container feature-inner">
+                <div class="feature-visual">
+                    <img src="./assets/taj mahal.jpg"
+                        srcset="./assets/taj mahal-480w.jpg 480w, ./assets/taj mahal-800w.jpg 800w, ./assets/taj mahal-1200w.jpg 1200w"
+                        sizes="(max-width:600px) 100vw, 480px" alt="Hand-printed Indian textile close-up"
+                        loading="lazy" />
+                </div>
+                <div class="feature-copy">
+                    <h2>Heritage that moves with time</h2>
+                    <p class="lead">
+                        Discover state traditions, authentic crafts, and support local
+                        makers — modern, curated experiences.
+                    </p>
+                    <div class="feature-actions">
+                        <a class="btn primary" href="#states">Explore States</a>
+                        <a class="btn ghost" href="#shop">Shop Local</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="states" class="states container">
+            <h3>Explore States</h3>
+            <div class="states-grid reveal">
+                <a class="state-card" href="html/andraPradesh.html">
+                    <img alt="Andhra Pradesh — hand block printing" src="./assets/andhraCulture.jpg"
+                        sizes="(max-width:600px) 100vw, 280px" loading="lazy" />
+                    <div class="card-info">
+                        <h4>Andhra Pradesh</h4>
+                        <p>Kalamkari & coastal flavors</p>
+                    </div>
+                </a>
+                <a class="state-card" href="html/assam.html">
+                    <img alt="Assam silk weaver" src="./assets/assamCulture.jpg" sizes="(max-width:600px) 100vw, 280px"
+                        loading="lazy" />
+                    <div class="card-info">
+                        <h4>Assam</h4>
+                        <p>Tea & silk heritage</p>
+                    </div>
+                </a>
+                <a class="state-card" href="html/jammu.html">
+                    <img alt="Jammu mountains and crafts" src="./assets/jammuCulture.jpg"
+                        sizes="(max-width:600px) 100vw, 280px" loading="lazy" />
+                    <div class="card-info">
+                        <h4>Jammu</h4>
+                        <p>Mountain crafts</p>
+                    </div>
+                </a>
+                <a class="state-card" href="html/jharkhand.html">
+                    <img alt="Jharkhand tribal pottery" src="./assets/jharkhandCulture.jpg"
+                        sizes="(max-width:600px) 100vw, 280px" loading="lazy" />
+                    <div class="card-info">
+                        <h4>Jharkhand</h4>
+                        <p>Tribal arts</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <section id="shop" class="shop container">
+            <h3>Popular Picks</h3>
+            <div class="products-grid reveal">
+                <article class="product-card">
+                    <img alt="Kalamkari scarf detailed pattern" src="./assets/images/5439054-w800.jpg" srcset="
+                ./assets/images/5439054-w320.jpg 320w,
+                ./assets/images/5439054-w640.jpg 640w,
+                ./assets/images/5439054-w800.jpg 800w
+              " sizes="(max-width:600px) 100vw, 120px" loading="lazy" />
+                    <div class="p-info">
+                        <h4>Kalamkari Scarf</h4>
+                        <p>Hand-printed. ₹1,200</p>
+                    </div>
+                    <div class="p-actions">
+                        <button class="buy" data-product="Kalamkari Scarf">
+                            Add to Cart
+                        </button>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <img alt="Assam silk fabric close up" src="./assets/images/30245257-w800.jpg" srcset="
+                ./assets/images/30245257-w320.jpg 320w,
+                ./assets/images/30245257-w640.jpg 640w,
+                ./assets/images/30245257-w800.jpg 800w
+              " sizes="(max-width:600px) 100vw, 120px" loading="lazy" />
+                    <div class="p-info">
+                        <h4>Assam Silk</h4>
+                        <p>Woven luxury. ₹2,500</p>
+                    </div>
+                    <div class="p-actions">
+                        <button class="buy" data-product="Assam Silk">Add to Cart</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>
+                &copy; <span id="year"></span> Bharat Vibe. All rights reserved to Abhishek @devloper
+            </p>
+            <nav aria-label="Footer">
+                <ul class="footer-links">
+                    <li><a href="#">Privacy</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="container" style="
+          padding-top: 0.5rem;
+          font-size: 0.85rem;
+          color: var(--muted);
+          text-align: right;
+        ">
+            Images:
+            <a href="https://www.pexels.com" target="_blank" rel="noopener">Pexels</a>,
+            <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a>
+            <a href="https://www.wikipedia.org/" target="_blank" rel="noopener">Wikipedia</a>
+        </div>
+    </footer>
+
+    <!-- Modal -->
+    <div id="modal" class="modal" aria-hidden="true">
+        <div class="modal-panel" role="dialog" aria-modal="true">
+            <button class="modal-close" aria-label="Close">✕</button>
+            <div class="modal-body">
+                <h4 id="modal-title">Buy</h4>
+                <p id="modal-desc">Add to cart or go to checkout (demo).</p>
+                <div class="modal-actions">
+                    <button id="confirm-buy" class="btn primary">Confirm</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cart Drawer -->
+    <aside id="cart-drawer" class="cart-drawer" aria-hidden="true" aria-label="Shopping cart">
+        <div class="cart-inner">
+            <header class="cart-header">
+                <h4>Your Cart</h4>
+                <button id="cart-close" aria-label="Close cart">✕</button>
+            </header>
+            <div id="drawer-list" class="drawer-list">No items yet.</div>
+            <footer class="cart-footer">
+                <div class="cart-total">Items: <span id="drawer-count">0</span></div>
+                <div class="cart-actions">
+                    <button id="drawer-clear" class="btn">Clear</button><button id="drawer-checkout"
+                        class="btn primary">Checkout</button>
+                </div>
+            </footer>
+        </div>
+    </aside>
+
+    <script src="index.js" defer></script>
+    <script src="reels.js"></script>
+</body>
+
+</html>
